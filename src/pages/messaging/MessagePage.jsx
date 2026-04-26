@@ -29,6 +29,7 @@ export default function MessagesPage() {
   const [message,      setMessage]      = useState('');
   const [search,       setSearch]       = useState('');
 
+
   // Fetch conversations
   const { data: convsData, isLoading: convsLoading } = useQuery({
     queryKey: ['conversations'],
